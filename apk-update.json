@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package": "com.bidapro.game",
-  "versionCode": 2,
-  "versionName": "v2",
-  "apkUrl": "https://namh38873-code.github.io/bida-pro-updates/apk/Bi-a-Pro-v2.apk",
-  "sha256": "5275426f877f0f59bb4cb90e2282d09588048e1a9b4e55b7a7b2ec811e8b68b3",
-  "size": 37103811,
-  "fileName": "Bi-a-Pro-v2.apk",
-  "notes": "Làm lại giao diện như ZingPlay: full màn hình tự tương thích, bi đậm rõ, tia ngắm chạm tới bi mục tiêu, vuốt trượt ngắm, lực trái trượt phải.",
+  "versionCode": 3,
+  "versionName": "v3",
+  "apkUrl": "https://namh38873-code.github.io/bida-pro-updates/apk/Bi-a-Pro-v3.apk",
+  "sha256": "90f56f05173b942a8636fb334c0b7cfbb3735701564746dccc9805fb133df10c",
+  "size": 41817590,
+  "fileName": "Bi-a-Pro-v3.apk",
+  "notes": "Ban giu ty le 2:1 khong keo dai, do hoa moi, bi lan xoay that, cham vuot dieu huong",
   "mandatory": false
 }
