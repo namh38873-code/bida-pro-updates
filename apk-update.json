@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "package": "com.bidapro.game",
+  "versionCode": 1,
+  "versionName": "v1",
+  "apkUrl": "https://namh38873-code.github.io/bida-pro-updates/apk/Bi-a-Pro-v1.apk",
+  "sha256": "b7293949801766f3cea9547195993815258b9635bf0603439f51c4dcb78cabc9",
+  "size": 31276796,
+  "fileName": "Bi-a-Pro-v1.apk",
+  "notes": "Bi-a Pro v1 (ten tam): 8 bong dau may, phong cuoc, shop co/ban, nhiem vu, cap nhat trong game.",
+  "mandatory": false
+}
