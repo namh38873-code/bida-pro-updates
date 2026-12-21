@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package": "com.bidapro.game",
-  "versionCode": 1,
-  "versionName": "v1",
-  "apkUrl": "https://namh38873-code.github.io/bida-pro-updates/apk/Bi-a-Pro-v1.apk",
-  "sha256": "b7293949801766f3cea9547195993815258b9635bf0603439f51c4dcb78cabc9",
-  "size": 31276796,
-  "fileName": "Bi-a-Pro-v1.apk",
-  "notes": "Bi-a Pro v1 (ten tam): 8 bong dau may, phong cuoc, shop co/ban, nhiem vu, cap nhat trong game.",
+  "versionCode": 2,
+  "versionName": "v2",
+  "apkUrl": "https://namh38873-code.github.io/bida-pro-updates/apk/Bi-a-Pro-v2.apk",
+  "sha256": "5275426f877f0f59bb4cb90e2282d09588048e1a9b4e55b7a7b2ec811e8b68b3",
+  "size": 37103811,
+  "fileName": "Bi-a-Pro-v2.apk",
+  "notes": "Làm lại giao diện như ZingPlay: full màn hình tự tương thích, bi đậm rõ, tia ngắm chạm tới bi mục tiêu, vuốt trượt ngắm, lực trái trượt phải.",
   "mandatory": false
 }
